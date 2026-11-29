@@ -2,7 +2,7 @@
  "about": {
   "title": "AI does the routine work, people handle the exceptions",
   "owner": "Dallin",
-  "as_of": "2026-11-29T12:02+00:00",
+  "as_of": "2026-11-29T13:02+00:00",
   "kit": "defs-2a86f0666e"
  },
  "machines": [
@@ -205,16 +205,20 @@
  },
  "checks": {
   "smoke": {
-   "at": "2026-11-28T12:23:48+00:00",
+   "at": "2026-11-29T12:22:35+00:00",
    "passed": 55,
    "failed": 0,
-   "seconds": 121,
+   "seconds": 153,
    "fails": []
   },
   "residency": {
    "msi-ai1": {
     "ok": true,
     "loaded": [
+     {
+      "name": "qwen3.5:9b",
+      "gpu_pct": 100
+     },
      {
       "name": "ornith-1.5:9b",
       "gpu_pct": 100
@@ -235,7 +239,7 @@
     "loaded": []
    }
   },
-  "residency_checked_at": "2026-11-29T12:01:59+00:00",
+  "residency_checked_at": "2026-11-29T13:02:00+00:00",
   "smoke_schedule": "daily at 12:20 UTC"
  },
  "activity": {
@@ -283,6 +287,10 @@
    {
     "day": "2026-11-28",
     "n": 10
+   },
+   {
+    "day": "2026-11-29",
+    "n": 10
    }
   ],
   "by_category": [
@@ -315,9 +323,9 @@
     "n": 4
    }
   ],
-  "total": 110,
-  "median_ms": 4938,
-  "local_share": 92,
+  "total": 120,
+  "median_ms": 4669,
+  "local_share": 91,
   "memories": 605,
   "proposals_decided": 60,
   "learn_runs": 10708
