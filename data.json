@@ -2,7 +2,7 @@
  "about": {
   "title": "AI does the routine work, people handle the exceptions",
   "owner": "Dallin",
-  "as_of": "2026-12-04T12:03+00:00",
+  "as_of": "2026-12-04T13:03+00:00",
   "kit": "defs-2a86f0666e"
  },
  "machines": [
@@ -205,10 +205,10 @@
  },
  "checks": {
   "smoke": {
-   "at": "2026-12-03T12:24:58+00:00",
+   "at": "2026-12-04T12:21:57+00:00",
    "passed": 55,
    "failed": 0,
-   "seconds": 184,
+   "seconds": 102,
    "fails": []
   },
   "residency": {
@@ -235,15 +235,11 @@
     "loaded": []
    }
   },
-  "residency_checked_at": "2026-12-04T11:58:37+00:00",
+  "residency_checked_at": "2026-12-04T12:58:38+00:00",
   "smoke_schedule": "daily at 12:20 UTC"
  },
  "activity": {
   "per_day": [
-   {
-    "day": "2026-11-20",
-    "n": 10
-   },
    {
     "day": "2026-11-21",
     "n": 10
@@ -295,12 +291,16 @@
    {
     "day": "2026-12-03",
     "n": 10
+   },
+   {
+    "day": "2026-12-04",
+    "n": 10
    }
   ],
   "by_category": [
    {
     "category": "quick",
-    "n": 25
+    "n": 24
    },
    {
     "category": "long_doc",
@@ -324,13 +324,13 @@
    },
    {
     "category": "other",
-    "n": 3
+    "n": 4
    }
   ],
-  "total": 160,
-  "median_ms": 4073,
-  "local_share": 86,
-  "memories": 605,
+  "total": 170,
+  "median_ms": 3883,
+  "local_share": 84,
+  "memories": 612,
   "proposals_decided": 60,
   "learn_runs": 11227
  },
