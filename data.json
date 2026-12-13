@@ -2,7 +2,7 @@
  "about": {
   "title": "AI does the routine work, people handle the exceptions",
   "owner": "Dallin",
-  "as_of": "2026-12-13T11:33+00:00",
+  "as_of": "2026-12-13T12:33+00:00",
   "kit": "defs-2a86f0666e"
  },
  "machines": [
@@ -205,24 +205,26 @@
  },
  "checks": {
   "smoke": {
-   "at": "2026-12-12T12:28:23+00:00",
-   "passed": 54,
-   "failed": 1,
-   "seconds": 464,
-   "fails": [
-    "split to CPU: ornith-1.5:9b (hub-core unloads it within 5 minutes; by hand: ollama stop <model>, then one request reloads it on the GPU)"
-   ]
+   "at": "2026-12-13T12:23:06+00:00",
+   "passed": 55,
+   "failed": 0,
+   "seconds": 167,
+   "fails": []
   },
   "residency": {
    "msi-ai1": {
     "ok": true,
     "loaded": [
      {
+      "name": "ornith-1.5:9b",
+      "gpu_pct": 100
+     },
+     {
       "name": "gemma4:12b",
       "gpu_pct": 100
      },
      {
-      "name": "ornith-1.5:9b",
+      "name": "nomic-embed-text:v1.5",
       "gpu_pct": 100
      }
     ]
@@ -238,18 +240,19 @@
    },
    "envy-ai": {
     "ok": true,
-    "loaded": []
+    "loaded": [
+     {
+      "name": "qwen3.5:4b",
+      "gpu_pct": 100
+     }
+    ]
    }
   },
-  "residency_checked_at": "2026-12-13T11:28:19+00:00",
+  "residency_checked_at": "2026-12-13T12:28:20+00:00",
   "smoke_schedule": "daily at 12:20 UTC"
  },
  "activity": {
   "per_day": [
-   {
-    "day": "2026-11-29",
-    "n": 10
-   },
    {
     "day": "2026-11-30",
     "n": 10
@@ -301,12 +304,16 @@
    {
     "day": "2026-12-12",
     "n": 10
+   },
+   {
+    "day": "2026-12-13",
+    "n": 10
    }
   ],
   "by_category": [
    {
     "category": "quick",
-    "n": 15
+    "n": 17
    },
    {
     "category": "long_doc",
@@ -314,7 +321,7 @@
    },
    {
     "category": "other",
-    "n": 13
+    "n": 11
    },
    {
     "category": "code",
@@ -333,10 +340,10 @@
     "n": 7
    }
   ],
-  "total": 250,
-  "median_ms": 4375,
-  "local_share": 78,
-  "memories": 606,
+  "total": 260,
+  "median_ms": 4814,
+  "local_share": 77,
+  "memories": 607,
   "proposals_decided": 60,
   "learn_runs": 11775
  },
