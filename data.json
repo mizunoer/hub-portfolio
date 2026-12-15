@@ -2,7 +2,7 @@
  "about": {
   "title": "AI does the routine work, people handle the exceptions",
   "owner": "Dallin",
-  "as_of": "2026-12-15T12:33+00:00",
+  "as_of": "2026-12-15T13:33+00:00",
   "kit": "defs-2a86f0666e"
  },
  "machines": [
@@ -205,26 +205,24 @@
  },
  "checks": {
   "smoke": {
-   "at": "2026-12-14T12:23:39+00:00",
-   "passed": 55,
-   "failed": 0,
-   "seconds": 179,
-   "fails": []
+   "at": "2026-12-15T12:37:38+00:00",
+   "passed": 54,
+   "failed": 1,
+   "seconds": 970,
+   "fails": [
+    "timed out after 720s: 'Write a Python function that merges two sorted lists, with tests.' (route not chosen; hub-core -> lr-serve :8100 -> litellm :4000 never answered)"
+   ]
   },
   "residency": {
    "msi-ai1": {
     "ok": true,
     "loaded": [
      {
-      "name": "gemma4:12b",
+      "name": "ornith-1.5:9b",
       "gpu_pct": 100
      },
      {
-      "name": "ornith-1.5:9b",
-      "gpu_pct": 66
-     },
-     {
-      "name": "nomic-embed-text:v1.5",
+      "name": "gemma4:12b",
       "gpu_pct": 100
      }
     ]
@@ -240,15 +238,10 @@
    },
    "envy-ai": {
     "ok": true,
-    "loaded": [
-     {
-      "name": "qwen3.5:4b",
-      "gpu_pct": 100
-     }
-    ]
+    "loaded": []
    }
   },
-  "residency_checked_at": "2026-12-15T12:28:49+00:00",
+  "residency_checked_at": "2026-12-15T13:28:50+00:00",
   "smoke_schedule": "daily at 12:20 UTC"
  },
  "activity": {
@@ -307,42 +300,42 @@
    },
    {
     "day": "2026-12-15",
-    "n": 2
+    "n": 10
    }
   ],
   "by_category": [
    {
     "category": "quick",
-    "n": 14
+    "n": 17
    },
    {
     "category": "long_doc",
-    "n": 12
+    "n": 14
    },
    {
     "category": "other",
     "n": 11
    },
    {
+    "category": "code",
+    "n": 7
+   },
+   {
+    "category": "research",
+    "n": 7
+   },
+   {
     "category": "task",
     "n": 7
    },
    {
-    "category": "code",
-    "n": 6
-   },
-   {
-    "category": "research",
-    "n": 6
-   },
-   {
     "category": "writing",
-    "n": 6
+    "n": 7
    }
   ],
-  "total": 272,
-  "median_ms": 4894,
-  "local_share": 76,
+  "total": 280,
+  "median_ms": 4948,
+  "local_share": 77,
   "memories": 605,
   "proposals_decided": 60,
   "learn_runs": 11795
