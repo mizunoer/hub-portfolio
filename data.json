@@ -2,7 +2,7 @@
  "about": {
   "title": "AI does the routine work, people handle the exceptions",
   "owner": "Dallin",
-  "as_of": "2026-12-15T11:33+00:00",
+  "as_of": "2026-12-15T12:33+00:00",
   "kit": "defs-2a86f0666e"
  },
  "machines": [
@@ -221,6 +221,10 @@
      },
      {
       "name": "ornith-1.5:9b",
+      "gpu_pct": 66
+     },
+     {
+      "name": "nomic-embed-text:v1.5",
       "gpu_pct": 100
      }
     ]
@@ -236,18 +240,19 @@
    },
    "envy-ai": {
     "ok": true,
-    "loaded": []
+    "loaded": [
+     {
+      "name": "qwen3.5:4b",
+      "gpu_pct": 100
+     }
+    ]
    }
   },
-  "residency_checked_at": "2026-12-15T11:28:49+00:00",
+  "residency_checked_at": "2026-12-15T12:28:49+00:00",
   "smoke_schedule": "daily at 12:20 UTC"
  },
  "activity": {
   "per_day": [
-   {
-    "day": "2026-12-01",
-    "n": 10
-   },
    {
     "day": "2026-12-02",
     "n": 10
@@ -299,6 +304,10 @@
    {
     "day": "2026-12-14",
     "n": 10
+   },
+   {
+    "day": "2026-12-15",
+    "n": 2
    }
   ],
   "by_category": [
@@ -308,31 +317,31 @@
    },
    {
     "category": "long_doc",
-    "n": 14
+    "n": 12
    },
    {
     "category": "other",
-    "n": 14
-   },
-   {
-    "category": "code",
-    "n": 7
-   },
-   {
-    "category": "research",
-    "n": 7
+    "n": 11
    },
    {
     "category": "task",
     "n": 7
    },
    {
+    "category": "code",
+    "n": 6
+   },
+   {
+    "category": "research",
+    "n": 6
+   },
+   {
     "category": "writing",
-    "n": 7
+    "n": 6
    }
   ],
-  "total": 270,
-  "median_ms": 4814,
+  "total": 272,
+  "median_ms": 4894,
   "local_share": 76,
   "memories": 605,
   "proposals_decided": 60,
