@@ -2,7 +2,7 @@
  "about": {
   "title": "AI does the routine work, people handle the exceptions",
   "owner": "Dallin",
-  "as_of": "2026-12-18T11:33+00:00",
+  "as_of": "2026-12-18T12:33+00:00",
   "kit": "defs-2a86f0666e"
  },
  "machines": [
@@ -205,11 +205,13 @@
  },
  "checks": {
   "smoke": {
-   "at": "2026-12-17T12:23:10+00:00",
-   "passed": 55,
-   "failed": 0,
-   "seconds": 120,
-   "fails": []
+   "at": "2026-12-18T12:25:59+00:00",
+   "passed": 54,
+   "failed": 1,
+   "seconds": 299,
+   "fails": [
+    "split to CPU: ornith-1.5:9b (hub-core unloads it within 5 minutes; by hand: ollama stop <model>, then one request reloads it on the GPU)"
+   ]
   },
   "residency": {
    "msi-ai1": {
@@ -217,6 +219,14 @@
     "loaded": [
      {
       "name": "gemma4:12b",
+      "gpu_pct": 100
+     },
+     {
+      "name": "ornith-1.5:9b",
+      "gpu_pct": 66
+     },
+     {
+      "name": "nomic-embed-text:v1.5",
       "gpu_pct": 100
      }
     ]
@@ -232,18 +242,19 @@
    },
    "envy-ai": {
     "ok": true,
-    "loaded": []
+    "loaded": [
+     {
+      "name": "qwen3.5:4b",
+      "gpu_pct": 100
+     }
+    ]
    }
   },
-  "residency_checked_at": "2026-12-18T11:29:34+00:00",
+  "residency_checked_at": "2026-12-18T12:29:34+00:00",
   "smoke_schedule": "daily at 12:20 UTC"
  },
  "activity": {
   "per_day": [
-   {
-    "day": "2026-12-04",
-    "n": 10
-   },
    {
     "day": "2026-12-05",
     "n": 10
@@ -295,12 +306,16 @@
    {
     "day": "2026-12-17",
     "n": 10
+   },
+   {
+    "day": "2026-12-18",
+    "n": 10
    }
   ],
   "by_category": [
    {
     "category": "quick",
-    "n": 18
+    "n": 16
    },
    {
     "category": "long_doc",
@@ -308,7 +323,7 @@
    },
    {
     "category": "other",
-    "n": 10
+    "n": 12
    },
    {
     "category": "code",
@@ -328,9 +343,9 @@
    }
   ],
   "total": 300,
-  "median_ms": 4948,
-  "local_share": 77,
-  "memories": 605,
+  "median_ms": 5193,
+  "local_share": 76,
+  "memories": 610,
   "proposals_decided": 60,
   "learn_runs": 12117
  },
