@@ -2,7 +2,7 @@
  "about": {
   "title": "AI does the routine work, people handle the exceptions",
   "owner": "Dallin",
-  "as_of": "2026-12-18T16:33+00:00",
+  "as_of": "2026-12-18T18:04+00:00",
   "kit": "defs-2a86f0666e"
  },
  "machines": [
@@ -222,7 +222,7 @@
       "gpu_pct": 100
      },
      {
-      "name": "ornith-1.5:9b",
+      "name": "nomic-embed-text:v1.5",
       "gpu_pct": 100
      }
     ]
@@ -241,7 +241,7 @@
     "loaded": []
    }
   },
-  "residency_checked_at": "2026-12-18T16:29:37+00:00",
+  "residency_checked_at": "2026-12-18T18:03:16+00:00",
   "smoke_schedule": "daily at 12:20 UTC"
  },
  "activity": {
