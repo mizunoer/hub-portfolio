@@ -2,7 +2,7 @@
  "about": {
   "title": "AI does the routine work, people handle the exceptions",
   "owner": "Dallin",
-  "as_of": "2026-12-19T11:52+00:00",
+  "as_of": "2026-12-19T12:52+00:00",
   "kit": "defs-2a86f0666e"
  },
  "machines": [
@@ -205,10 +205,10 @@
  },
  "checks": {
   "smoke": {
-   "at": "2026-12-18T12:25:59+00:00",
+   "at": "2026-12-19T12:26:14+00:00",
    "passed": 54,
    "failed": 1,
-   "seconds": 299,
+   "seconds": 294,
    "fails": [
     "split to CPU: ornith-1.5:9b (hub-core unloads it within 5 minutes; by hand: ollama stop <model>, then one request reloads it on the GPU)"
    ]
@@ -219,6 +219,14 @@
     "loaded": [
      {
       "name": "gemma4:12b",
+      "gpu_pct": 100
+     },
+     {
+      "name": "ornith-1.5:9b",
+      "gpu_pct": 66
+     },
+     {
+      "name": "nomic-embed-text:v1.5",
       "gpu_pct": 100
      }
     ]
@@ -234,18 +242,19 @@
    },
    "envy-ai": {
     "ok": true,
-    "loaded": []
+    "loaded": [
+     {
+      "name": "qwen3.5:4b",
+      "gpu_pct": 100
+     }
+    ]
    }
   },
-  "residency_checked_at": "2026-12-19T11:51:26+00:00",
+  "residency_checked_at": "2026-12-19T12:51:26+00:00",
   "smoke_schedule": "daily at 12:20 UTC"
  },
  "activity": {
   "per_day": [
-   {
-    "day": "2026-12-05",
-    "n": 10
-   },
    {
     "day": "2026-12-06",
     "n": 10
@@ -297,12 +306,16 @@
    {
     "day": "2026-12-18",
     "n": 10
+   },
+   {
+    "day": "2026-12-19",
+    "n": 10
    }
   ],
   "by_category": [
    {
     "category": "quick",
-    "n": 16
+    "n": 17
    },
    {
     "category": "long_doc",
@@ -310,7 +323,7 @@
    },
    {
     "category": "other",
-    "n": 12
+    "n": 11
    },
    {
     "category": "code",
@@ -330,8 +343,8 @@
    }
   ],
   "total": 300,
-  "median_ms": 5193,
-  "local_share": 76,
+  "median_ms": 5371,
+  "local_share": 75,
   "memories": 610,
   "proposals_decided": 61,
   "learn_runs": 12178
