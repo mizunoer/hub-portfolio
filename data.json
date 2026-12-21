@@ -2,7 +2,7 @@
  "about": {
   "title": "AI does the routine work, people handle the exceptions",
   "owner": "Dallin",
-  "as_of": "2026-12-21T11:52+00:00",
+  "as_of": "2026-12-21T12:52+00:00",
   "kit": "defs-2a86f0666e"
  },
  "machines": [
@@ -205,14 +205,11 @@
  },
  "checks": {
   "smoke": {
-   "at": "2026-12-20T12:29:40+00:00",
-   "passed": 53,
-   "failed": 2,
-   "seconds": 516,
-   "fails": [
-    "litellm -> envy-ai (local-general-envy): {\"id\":\"chatcmpl-c1d4efd5-0778-4945-b4cc-ad9c6b1619ee\",\"created\":1797769279,\"model\":\"local-general-envy\",\"object\":\"chat.completion\",\"choices\":[{\"finish_reason\":\"stop\",\"index\":0,\"message\":{\"content\":\"\",\"role\":\"assistant\"}}],\"usage\":{\"completion_tokens\":0,\"prompt_tokens\":14,\"total_tokens\":14}}",
-    "split to CPU: ornith-1.5:9b (hub-core unloads it within 5 minutes; by hand: ollama stop <model>, then one request reloads it on the GPU)"
-   ]
+   "at": "2026-12-21T12:24:54+00:00",
+   "passed": 55,
+   "failed": 0,
+   "seconds": 272,
+   "fails": []
   },
   "residency": {
    "msi-ai1": {
@@ -220,6 +217,14 @@
     "loaded": [
      {
       "name": "gemma4:12b",
+      "gpu_pct": 100
+     },
+     {
+      "name": "ornith-1.5:9b",
+      "gpu_pct": 100
+     },
+     {
+      "name": "nomic-embed-text:v1.5",
       "gpu_pct": 100
      }
     ]
@@ -238,15 +243,11 @@
     "loaded": []
    }
   },
-  "residency_checked_at": "2026-12-21T11:51:53+00:00",
+  "residency_checked_at": "2026-12-21T12:51:53+00:00",
   "smoke_schedule": "daily at 12:20 UTC"
  },
  "activity": {
   "per_day": [
-   {
-    "day": "2026-12-07",
-    "n": 10
-   },
    {
     "day": "2026-12-08",
     "n": 10
@@ -298,6 +299,10 @@
    {
     "day": "2026-12-20",
     "n": 10
+   },
+   {
+    "day": "2026-12-21",
+    "n": 10
    }
   ],
   "by_category": [
@@ -332,7 +337,7 @@
   ],
   "total": 300,
   "median_ms": 5548,
-  "local_share": 74,
+  "local_share": 72,
   "memories": 605,
   "proposals_decided": 62,
   "learn_runs": 12250
