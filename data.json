@@ -2,7 +2,7 @@
  "about": {
   "title": "AI does the routine work, people handle the exceptions",
   "owner": "Dallin",
-  "as_of": "2026-12-25T11:52+00:00",
+  "as_of": "2026-12-25T12:52+00:00",
   "kit": "defs-2a86f0666e"
  },
  "machines": [
@@ -205,10 +205,10 @@
  },
  "checks": {
   "smoke": {
-   "at": "2026-12-24T12:24:20+00:00",
+   "at": "2026-12-25T12:22:47+00:00",
    "passed": 55,
    "failed": 0,
-   "seconds": 189,
+   "seconds": 147,
    "fails": []
   },
   "residency": {
@@ -217,6 +217,14 @@
     "loaded": [
      {
       "name": "gemma4:12b",
+      "gpu_pct": 100
+     },
+     {
+      "name": "ornith-1.5:9b",
+      "gpu_pct": 100
+     },
+     {
+      "name": "nomic-embed-text:v1.5",
       "gpu_pct": 100
      }
     ]
@@ -235,15 +243,11 @@
     "loaded": []
    }
   },
-  "residency_checked_at": "2026-12-25T11:47:50+00:00",
+  "residency_checked_at": "2026-12-25T12:47:51+00:00",
   "smoke_schedule": "daily at 12:20 UTC"
  },
  "activity": {
   "per_day": [
-   {
-    "day": "2026-12-11",
-    "n": 10
-   },
    {
     "day": "2026-12-12",
     "n": 10
@@ -295,12 +299,16 @@
    {
     "day": "2026-12-24",
     "n": 10
+   },
+   {
+    "day": "2026-12-25",
+    "n": 10
    }
   ],
   "by_category": [
    {
     "category": "other",
-    "n": 20
+    "n": 19
    },
    {
     "category": "long_doc",
@@ -308,7 +316,7 @@
    },
    {
     "category": "quick",
-    "n": 8
+    "n": 9
    },
    {
     "category": "code",
@@ -328,8 +336,8 @@
    }
   ],
   "total": 300,
-  "median_ms": 6165,
-  "local_share": 71,
+  "median_ms": 6370,
+  "local_share": 70,
   "memories": 605,
   "proposals_decided": 66,
   "learn_runs": 12724
